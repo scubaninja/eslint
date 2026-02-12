@@ -56,6 +56,7 @@ After that, you can run ESLint on any file or directory like this:
 ```shell
 npx eslint yourfile.js
 ```
+### Quick smoke tests
 
 ### pnpm Installation
 
